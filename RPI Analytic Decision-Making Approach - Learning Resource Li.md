@@ -99,5 +99,3 @@ No analytical question exists in a vacuum. Understanding context is essential to
 - Coursera: *Solving Business Problems Using Data Analytics*
 
 This resource provides a broader look at the analytics process.
-
-
